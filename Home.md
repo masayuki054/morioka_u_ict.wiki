@@ -1,1 +1,4 @@
-Welcome to the morioka_u_ict wiki!
+# 情報処理演習2019 のための 掲示板です。
+
+講義中に
+
